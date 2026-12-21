@@ -22,6 +22,7 @@ Personal collection of my Java solutions to Data Structures and Algorithms probl
 ## Array
 |  |
 | ------- |
+| [0011-container-with-most-water](https://github.com/tanushka-devabattula/leetcode-solutions/tree/master/0011-container-with-most-water) |
 | [0026-remove-duplicates-from-sorted-array](https://github.com/tanushka-devabattula/leetcode-solutions/tree/master/0026-remove-duplicates-from-sorted-array) |
 | [0027-remove-element](https://github.com/tanushka-devabattula/leetcode-solutions/tree/master/0027-remove-element) |
 | [0031-next-permutation](https://github.com/tanushka-devabattula/leetcode-solutions/tree/master/0031-next-permutation) |
@@ -81,6 +82,7 @@ Personal collection of my Java solutions to Data Structures and Algorithms probl
 ## Two Pointers
 |  |
 | ------- |
+| [0011-container-with-most-water](https://github.com/tanushka-devabattula/leetcode-solutions/tree/master/0011-container-with-most-water) |
 | [0019-remove-nth-node-from-end-of-list](https://github.com/tanushka-devabattula/leetcode-solutions/tree/master/0019-remove-nth-node-from-end-of-list) |
 | [0026-remove-duplicates-from-sorted-array](https://github.com/tanushka-devabattula/leetcode-solutions/tree/master/0026-remove-duplicates-from-sorted-array) |
 | [0027-remove-element](https://github.com/tanushka-devabattula/leetcode-solutions/tree/master/0027-remove-element) |
@@ -328,4 +330,8 @@ Personal collection of my Java solutions to Data Structures and Algorithms probl
 |  |
 | ------- |
 | [2685-count-the-number-of-complete-components](https://github.com/tanushka-devabattula/leetcode-solutions/tree/master/2685-count-the-number-of-complete-components) |
+## Greedy
+|  |
+| ------- |
+| [0011-container-with-most-water](https://github.com/tanushka-devabattula/leetcode-solutions/tree/master/0011-container-with-most-water) |
 <!---LeetCode Topics End-->
