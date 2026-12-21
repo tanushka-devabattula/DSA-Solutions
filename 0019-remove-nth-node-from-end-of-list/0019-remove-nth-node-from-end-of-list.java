@@ -23,8 +23,8 @@ class Solution {
         }
         
 
-        if(fast==null)
-        return head.next;
+        // if(fast==null)
+        // return head.next;
 
         while(fast.next !=null)
         {
