@@ -16,7 +16,12 @@ class Solution {
         ListNode fast=head;
         ListNode slow=head;
         for(int i=0;i<n;i++)
-        fast=fast.next;
+        {
+             if(fast.next==null)
+              return head.next;
+          fast=fast.next;
+        }
+        
 
         if(fast==null)
         return head.next;
