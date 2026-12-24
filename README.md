@@ -222,6 +222,7 @@ Personal collection of my Java solutions to Data Structures and Algorithms probl
 | ------- |
 | [0079-word-search](https://github.com/tanushka-devabattula/leetcode-solutions/tree/master/0079-word-search) |
 | [0242-valid-anagram](https://github.com/tanushka-devabattula/leetcode-solutions/tree/master/0242-valid-anagram) |
+| [1021-remove-outermost-parentheses](https://github.com/tanushka-devabattula/leetcode-solutions/tree/master/1021-remove-outermost-parentheses) |
 | [1143-longest-common-subsequence](https://github.com/tanushka-devabattula/leetcode-solutions/tree/master/1143-longest-common-subsequence) |
 | [2114-maximum-number-of-words-found-in-sentences](https://github.com/tanushka-devabattula/leetcode-solutions/tree/master/2114-maximum-number-of-words-found-in-sentences) |
 ## Meet in the Middle
@@ -273,6 +274,7 @@ Personal collection of my Java solutions to Data Structures and Algorithms probl
 | ------- |
 | [0094-binary-tree-inorder-traversal](https://github.com/tanushka-devabattula/leetcode-solutions/tree/master/0094-binary-tree-inorder-traversal) |
 | [0234-palindrome-linked-list](https://github.com/tanushka-devabattula/leetcode-solutions/tree/master/0234-palindrome-linked-list) |
+| [1021-remove-outermost-parentheses](https://github.com/tanushka-devabattula/leetcode-solutions/tree/master/1021-remove-outermost-parentheses) |
 ## Knapsack Problem
 |  |
 | ------- |
@@ -344,4 +346,8 @@ Personal collection of my Java solutions to Data Structures and Algorithms probl
 |  |
 | ------- |
 | [0148-sort-list](https://github.com/tanushka-devabattula/leetcode-solutions/tree/master/0148-sort-list) |
+## Bracket Sequences
+|  |
+| ------- |
+| [1021-remove-outermost-parentheses](https://github.com/tanushka-devabattula/leetcode-solutions/tree/master/1021-remove-outermost-parentheses) |
 <!---LeetCode Topics End-->
