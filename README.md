@@ -44,6 +44,7 @@ Personal collection of my Java solutions to Data Structures and Algorithms probl
 | [0188-best-time-to-buy-and-sell-stock-iv](https://github.com/tanushka-devabattula/leetcode-solutions/tree/master/0188-best-time-to-buy-and-sell-stock-iv) |
 | [0189-rotate-array](https://github.com/tanushka-devabattula/leetcode-solutions/tree/master/0189-rotate-array) |
 | [0200-number-of-islands](https://github.com/tanushka-devabattula/leetcode-solutions/tree/master/0200-number-of-islands) |
+| [0228-summary-ranges](https://github.com/tanushka-devabattula/leetcode-solutions/tree/master/0228-summary-ranges) |
 | [0229-majority-element-ii](https://github.com/tanushka-devabattula/leetcode-solutions/tree/master/0229-majority-element-ii) |
 | [0268-missing-number](https://github.com/tanushka-devabattula/leetcode-solutions/tree/master/0268-missing-number) |
 | [0283-move-zeroes](https://github.com/tanushka-devabattula/leetcode-solutions/tree/master/0283-move-zeroes) |
